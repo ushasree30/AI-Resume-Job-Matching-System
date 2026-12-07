@@ -104,6 +104,14 @@ To help students and job seekers improve their resumes through automated resume 
 
 ATS scores and resume evaluations are educational estimates. They do not represent the actual scoring systems of specific companies or recruitment platforms. Always verify AI-generated recommendations before using them.
 
+
+
 ## 👩‍💻 Author
 
-Developed as an AI and Machine Learning project using Python and Google Gemini AI.
+**Ushasree**
+
+B.Tech Computer Science and Engineering Student
+
+Developed the AI Resume & Job Matching System using Python, Streamlit, Google Gemini AI, and Supabase.
+
+GitHub: [@ushasree30](https://github.com/ushasree30)
